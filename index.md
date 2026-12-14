@@ -32,7 +32,7 @@ My current research interests include crowdsourced and citizen-generated data as
 This semester at Chiang Mai University, I will be teaching:
 
 - CE251443: *Introductory Geospatial Technology for Civil Engineers*
-- CE251343: *Surveying for Civil Engineering*
+- [CE251343: *Survey for Civil Engineering*](https://pongnj.github.io/CMU_CE251343/)
 
 Next semester, I hope to teach a course in Geospatial Programming, as well as other courses related to my research.
 
