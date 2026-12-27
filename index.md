@@ -6,7 +6,7 @@ layout: homepage
 
 My name is Natchapon Jongwiriyanurak, though I also go by “Pong”. I completed my PhD in Geographic Information Science at [SpaceTimeLab](https://www.ucl.ac.uk/engineering/civil-environmental-geomatic-engineering/research/groups-centres-and-sections/spacetimelab), [Department of Civil, Environmental and Geomatic Engineering](https://www.ucl.ac.uk/civil-environmental-geomatic-engineering/), [UCL](https://www.ucl.ac.uk/), supervised by Dr [James Haworth](https://profiles.ucl.ac.uk/24884-james-haworth) and Dr [Nicola Christie](https://profiles.ucl.ac.uk/33086-nicola-christie). 
 
-My research explores how advanced methods can be applied to real-world challenges in the built environment, with a particular focus on **GIScience, multimodal data, and models** for applications in **transportation and urban analytics**. During my PhD, I was also a visiting researcher at the [Applied Geotechnologies Research Group](https://geotech.webs.uvigo.es/en), [CINTECX](https://cintecx.uvigo.es/en/), [UVigo](https://www.uvigo.gal/en) in Spain. 
+My research explores how advanced methods can be applied to real-world challenges in the built environment, with a particular focus on **GIScience, multimodal data, and models** for applications in **transportation and urban analytics**. During my PhD, I was also a visiting researcher working with [Mario Soilán](https://portalcientifico.uvigo.gal/investigadores/874956/detalle?lang=en) at the [Applied Geotechnologies Research Group](https://geotech.webs.uvigo.es/en), [CINTECX](https://cintecx.uvigo.es/en/), [UVigo](https://www.uvigo.gal/en) in Spain.
 
 I recently joined the [Department of Civil Engineering](https://civil.eng.cmu.ac.th/?page_id=936&lang=en) at Chiang Mai University as a Lecturer.
 
@@ -61,7 +61,20 @@ My engineering career lasted three months—as a survey engineering intern. I wo
 During my PhD, I worked as a research assistant on projects including [WalCycData](https://www.eiturbanmobility.eu/projects/walcycdata/), which we launched in Munich, Germany, and Ostrava, Czech Republic, and UCL's [100 Cyclists Project](https://www.ucl.ac.uk/engineering/research-projects/2021/jun/100-cyclists-project) in London. Both projects explored and mapped how cyclists interact with their surroundings and other road users, including situations such as close overtaking. 🚲
 
 
-## Summer Schools and Research Programmes
+## Awards and Grants
+
+- Travel Grant, Urban Science and Sustainability.
+- Travel Grant, International Conference on Computer Vision (ICCV).
+- Travel Grant, Regan Smeed – UCL Transport Institute.
+- Travel Grant, Chulalongkorn University Transportation Institute.
+- Education Awards for Excellence, Anglo-Thai Society.
+- Global Engagement Fund, University College London, for the UK–Thailand Workshop on Artificial Intelligence for Traffic Safety Analysis.
+- Faculty of Engineering Research Grant [ENG-66-002], Chulalongkorn University.
+- Merit Award (Public Sector – Digital Government), Asia Pacific ICT Alliance Awards (APICTA 2019), Hạ Long, Vietnam.
+- Winner in Big Data, Thailand ICT Award (TICTA 2019), Bangkok, Thailand.
+- Finalist, Global Cleantech Innovation Programme (GCIP), United Nations Industrial Development Organisation (UNIDO), Bangkok, Thailand.
+
+## Summer Schools
 
 I have attended the following programmes:
 
@@ -78,16 +91,3 @@ I have served as a reviewer or programme committee member for conferences and jo
 I volunteered for CPGIS 2023. I also ranked first in London and fifth in Europe in Mapillary's [Complete the Map Europe 2025](https://blog.mapillary.com/update/2025/05/30/completethemap-europe-2025). 🗺️
 
 I helped organise, co-host, and present at the Workshop on AI for Traffic Safety Analysis in Bangkok, organised by Chulalongkorn University and UCL.
-
-## Awards and Grants
-
-- Travel Grant, Urban Science and Sustainability.
-- Travel Grant, International Conference on Computer Vision (ICCV).
-- Travel Grant, Regan Smeed – UCL Transport Institute.
-- Travel Grant, Chulalongkorn University Transportation Institute.
-- Education Awards for Excellence, Anglo-Thai Society.
-- Global Engagement Fund, University College London, for the UK–Thailand Workshop on Artificial Intelligence for Traffic Safety Analysis.
-- Faculty of Engineering Research Grant [ENG-66-002], Chulalongkorn University.
-- Merit Award (Public Sector – Digital Government), Asia Pacific ICT Alliance Awards (APICTA 2019), Hạ Long, Vietnam.
-- Winner in Big Data, Thailand ICT Award (TICTA 2019), Bangkok, Thailand.
-- Finalist, Global Cleantech Innovation Programme (GCIP), United Nations Industrial Development Organisation (UNIDO), Bangkok, Thailand.
