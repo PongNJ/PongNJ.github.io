@@ -34,7 +34,16 @@ This semester at Chiang Mai University, I will be teaching:
 - CE251443: *Introductory Geospatial Technology for Civil Engineers*
 - [CE251343: *Survey for Civil Engineering*](https://pongnj.github.io/CMU_CE251343/)
 
-Next semester, I hope to teach a course in Geospatial Programming, as well as other courses related to my research.
+<div markdown="1" style="background: #f0f6f8; color: #263b45; border-left: 4px solid #477f92; border-radius: 4px; padding: 16px 20px 1px; margin: 22px 0;">
+
+**Coming in semester 1/2027 at Chiang Mai University**
+
+I plan to teach:
+
+- *Applied Geospatial Technology* (undergraduate): This year's challenge will focus on mapping shade for people walking, cycling, and riding motorcycles on campus.
+- *Geospatial Research Methods for Engineering* (postgraduate): This course will cover spatial analysis, machine learning, and recent approaches such as large language models and vision-language models, with applications in engineering. Students will explore topics related to their research interests, analyse data, build models, and develop a public repository.
+
+</div>
 
 I have contributed to teaching at UCL across several undergraduate and postgraduate modules as a **Postgraduate Teaching Assistant (PGTA)** and **Guest Lecturer**:
 - CEGE0012: *Scenarios in Civil Engineering*  
@@ -45,4 +54,40 @@ I have contributed to teaching at UCL across several undergraduate and postgradu
 - CEGE0097: *Spatial Analysis and Geocomputation*  
 - CEGE0042: *Spatial-Temporal Data Analysis and Data Mining (STDM)*  
 
-<!-- {% include_relative _includes/services.md %} -->
+## Working Experience
+
+My engineering career lasted three months—as a survey engineering intern. I worked for one year as a research assistant with the [Traffy team](https://www.nectec.or.th/en/research/cnwrg/cnwrg-its.html) at NECTEC, currently running [Traffy Fondue](https://www.traffy.in.th/). 📢
+
+During my PhD, I worked as a research assistant on projects including [WalCycData](https://www.eiturbanmobility.eu/projects/walcycdata/), which we launched in Munich, Germany, and Ostrava, Czech Republic, and UCL's [100 Cyclists Project](https://www.ucl.ac.uk/engineering/research-projects/2021/jun/100-cyclists-project) in London. Both projects explored and mapped how cyclists interact with their surroundings and other road users, including situations such as close overtaking. 🚲
+
+
+## Summer Schools and Research Programmes
+
+I have attended the following programmes:
+
+- *International GeoInformatics Summer School*, hosted by the State Key Laboratory of Information Engineering in Surveying, Mapping and Remote Sensing (LIESMARS).
+- *Graduate Research Academy*, hosted by the Chulalongkorn University Transportation Institute (CUTI), together with the University of Southern California and the University of Tokyo.
+- *Urban Science and Sustainable Development (USS) Summer School*, hosted by the Institute of Urban Environment, Chinese Academy of Sciences; the State Key Laboratory of Regional and Urban Ecology; the International Society for Industrial Ecology's Sustainable Urban Systems section; the International Science Council's Urban Health and Wellbeing Programme; and the International Society for Spatial Methods.
+
+And yes, they were all fully funded. 😄
+
+## Services and Activities
+
+I have served as a reviewer or programme committee member for conferences and journals, including SIGSPATIAL, ICRA, *Annals of GIS*, and the *IEEE Open Journal of Intelligent Transportation Systems*.
+
+I volunteered for CPGIS 2023. I also ranked first in London and fifth in Europe in Mapillary's [Complete the Map Europe 2025](https://blog.mapillary.com/update/2025/05/30/completethemap-europe-2025). 🗺️
+
+I helped organise, co-host, and present at the Workshop on AI for Traffic Safety Analysis in Bangkok, organised by Chulalongkorn University and UCL.
+
+## Awards and Grants
+
+- Travel Grant, Urban Science and Sustainability.
+- Travel Grant, International Conference on Computer Vision (ICCV).
+- Travel Grant, Regan Smeed – UCL Transport Institute.
+- Travel Grant, Chulalongkorn University Transportation Institute.
+- Education Awards for Excellence, Anglo-Thai Society.
+- Global Engagement Fund, University College London, for the UK–Thailand Workshop on Artificial Intelligence for Traffic Safety Analysis.
+- Faculty of Engineering Research Grant [ENG-66-002], Chulalongkorn University.
+- Merit Award (Public Sector – Digital Government), Asia Pacific ICT Alliance Awards (APICTA 2019), Hạ Long, Vietnam.
+- Winner in Big Data, Thailand ICT Award (TICTA 2019), Bangkok, Thailand.
+- Finalist, Global Cleantech Innovation Programme (GCIP), United Nations Industrial Development Organisation (UNIDO), Bangkok, Thailand.
